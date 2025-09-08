@@ -1,0 +1,382 @@
+{
+  "cards": [
+    {
+      "type": "text",
+      "title": "Do 2 minutes.",
+      "text": "Start for 120 seconds. Most days two minutes becomes ten — and ten becomes habit.",
+      "bigWord": "START"
+    },
+    {
+      "type": "text",
+      "title": "Small wins compound.",
+      "text": "One healthy choice today stacks into a stronger body and clearer mind next month.",
+      "bigWord": "COMPOUND"
+    },
+    {
+      "type": "text",
+      "title": "Choose your future self.",
+      "text": "Make the choice your future self will thank you for — a tiny vote for who you want to become.",
+      "bigWord": "FUTURE"
+    },
+    {
+      "type": "text",
+      "title": "Beat the 'later' trap.",
+      "text": "Say 'one rep now' and do it. Action breaks the loop of delay.",
+      "bigWord": "NOW"
+    },
+    {
+      "type": "text",
+      "title": "You are who you repeat.",
+      "text": "Show up once in the way the person you admire would. Identity follows action.",
+      "bigWord": "IDENTITY"
+    },
+    {
+      "type": "text",
+      "title": "Design better defaults.",
+      "text": "Make healthy the easy option: water visible, veggies prepped, shoes ready.",
+      "bigWord": "DEFAULTS"
+    },
+    {
+      "type": "text",
+      "title": "Pack one good snack.",
+      "text": "If a healthy option is already in your bag, cravings pick it more often than not.",
+      "bigWord": "SNACK"
+    },
+    {
+      "type": "text",
+      "title": "Celebrate tiny wins.",
+      "text": "Logged one glass of water? Great — reward the habit with a quick smile or note.",
+      "bigWord": "CELEBRATE"
+    },
+    {
+      "type": "text",
+      "title": "Swap don’t forbid.",
+      "text": "Choose a roasted or grilled version instead of frying — small swaps keep you satisfied.",
+      "bigWord": "SWAP"
+    },
+    {
+      "type": "text",
+      "title": "Move now, worry later.",
+      "text": "Five minutes of movement clears the fog. You’ll think better after you move.",
+      "bigWord": "MOVE"
+    },
+    {
+      "type": "text",
+      "title": "If–then wins.",
+      "text": "If I finish work, then I’ll do a 5-minute walk. Build triggers into your day.",
+      "bigWord": "IF-THEN"
+    },
+    {
+      "type": "text",
+      "title": "Bounced back beats perfect.",
+      "text": "A slip is information, not identity. Get back on track with one small step.",
+      "bigWord": "RESUME"
+    },
+    {
+      "type": "text",
+      "title": "Habit stacking works.",
+      "text": "Attach one new habit to something you already do — after tea, do a two-minute stretch.",
+      "bigWord": "STACK"
+    },
+    {
+      "type": "text",
+      "title": "Make cues obvious.",
+      "text": "Put your running shoes by the door. Seeing them nudges action automatically.",
+      "bigWord": "CUES"
+    },
+    {
+      "type": "text",
+      "title": "Tell one person.",
+      "text": "Share your plan with a friend — accountability is a quiet superpower.",
+      "bigWord": "ACCOUNT"
+    },
+    {
+      "type": "text",
+      "title": "Savor the first two bites.",
+      "text": "Slow down for two mindful bites and notice flavor — you’ll be satisfied sooner.",
+      "bigWord": "SAVOR"
+    },
+    {
+      "type": "text",
+      "title": "Pause the urge.",
+      "text": "Cravings peak at about 10 minutes. Pause, breathe, then decide.",
+      "bigWord": "PAUSE"
+    },
+    {
+      "type": "text",
+      "title": "Create a go-to meal.",
+      "text": "Have one nutritious, fast recipe you can make without thinking when time is tight.",
+      "bigWord": "GOTO"
+    },
+    {
+      "type": "text",
+      "title": "Track one metric.",
+      "text": "Pick water, steps, or vegetables and measure it for a week — clarity beats guessing.",
+      "bigWord": "TRACK"
+    },
+    {
+      "type": "text",
+      "title": "Choose, don’t should.",
+      "text": "Say 'I choose to move' instead of 'I should' — language changes behavior.",
+      "bigWord": "CHOOSE"
+    },
+    {
+      "type": "text",
+      "title": "Move temptations away.",
+      "text": "Make unhealthy foods harder to reach so willpower isn’t your only defense.",
+      "bigWord": "OUTSOURCE"
+    },
+    {
+      "type": "text",
+      "title": "Reward the routine.",
+      "text": "Celebrate consistency with non-food rewards: a playlist, a call with a friend, new socks.",
+      "bigWord": "REWARD"
+    },
+    {
+      "type": "text",
+      "title": "Do it together.",
+      "text": "Short challenges with friends multiply motivation — pick one and invite someone.",
+      "bigWord": "TOGETHER"
+    },
+    {
+      "type": "text",
+      "title": "Set micro goals.",
+      "text": "Today’s goal: one extra glass of water. Tiny, obvious, achievable.",
+      "bigWord": "MICRO"
+    },
+    {
+      "type": "text",
+      "title": "Picture the outcome.",
+      "text": "Close your eyes for 30 seconds and imagine the energy you’ll have after one healthy choice.",
+      "bigWord": "VISION"
+    },
+    {
+      "type": "text",
+      "title": "Make food prep easy.",
+      "text": "Pre-chop vegetables and portion snacks so healthy eats feel effortless.",
+      "bigWord": "EASE"
+    },
+    {
+      "type": "text",
+      "title": "Start with protein.",
+      "text": "A protein-first meal slows hunger and powers your afternoon choices.",
+      "bigWord": "PROTEIN"
+    },
+    {
+      "type": "text",
+      "title": "Energy is earned.",
+      "text": "Move for five minutes and notice the lift in mood and focus — energy responds to action.",
+      "bigWord": "VITALITY"
+    },
+    {
+      "type": "text",
+      "title": "Practice one ‘no’.",
+      "text": "Politely decline one impulse today and feel the control that follows.",
+      "bigWord": "BOUNDARY"
+    },
+    {
+      "type": "text",
+      "title": "Be kind to yourself.",
+      "text": "Talk to yourself like a coach, not a judge. Kindness fuels repetition.",
+      "bigWord": "KINDNESS"
+    },
+    {
+      "type": "text",
+      "title": "Create a short ritual.",
+      "text": "A simple pre-work ritual — water, shoes, song — signals your brain it’s time.",
+      "bigWord": "RITUAL"
+    },
+    {
+      "type": "text",
+      "title": "Temptation bundle.",
+      "text": "Only watch your favourite show while exercising — pair pleasure with progress.",
+      "bigWord": "BUNDLE"
+    },
+    {
+      "type": "text",
+      "title": "Prepare tonight.",
+      "text": "Lay out clothes and a glass of water before bed — morning wins start the night before.",
+      "bigWord": "BEDTIME"
+    },
+    {
+      "type": "text",
+      "title": "Love the process.",
+      "text": "Count steps, reps, and effort, not guilt. Process creates sustainable change.",
+      "bigWord": "PROCESS"
+    },
+    {
+      "type": "text",
+      "title": "Protect your streak.",
+      "text": "Keep a simple chain alive — even a small action preserves momentum.",
+      "bigWord": "STREAK"
+    },
+    {
+      "type": "text",
+      "title": "Ask 'one thing'.",
+      "text": "Every morning ask: 'What’s one healthy thing I can do today?' Do that single thing.",
+      "bigWord": "ONE"
+    },
+     {
+      "type": "text",
+      "title": "Find Your 'Why'.",
+      "text": "Connect your habits to a deeper purpose. 'I move to have energy for my kids' is more powerful than 'I should work out.'",
+      "bigWord": "WHY"
+    },
+    {
+      "type": "text",
+      "title": "Progress Over Perfection.",
+      "text": "Aim to be 1% better, not instantly perfect. Small, messy progress is infinitely better than stalled perfection.",
+      "bigWord": "PROGRESS"
+    },
+    {
+      "type": "text",
+      "title": "Forgive the 'Miss'.",
+      "text": "Missed a day? Don't let it become two. The goal isn't perfection; it's getting back on track immediately.",
+      "bigWord": "RESET"
+    },
+    {
+      "type": "text",
+      "title": "Listen to Your Body.",
+      "text": "Some days you have energy, some days you need rest. Tune in and honor what your body is telling you.",
+      "bigWord": "LISTEN"
+    },
+    {
+      "type": "text",
+      "title": "Trust the Process.",
+      "text": "Results take time. Fall in love with the daily actions, and the long-term outcome will take care of itself.",
+      "bigWord": "TRUST"
+    },
+    {
+      "type": "text",
+      "title": "Gratitude Shift.",
+      "text": "Take 30 seconds to appreciate what your body can do right now. Gratitude turns obligation into opportunity.",
+      "bigWord": "THANKS"
+    },
+    {
+      "type": "text",
+      "title": "Prioritize Sleep.",
+      "text": "Aim for 7-9 hours. Sleep repairs muscle, balances hormones, and sharpens your mind for better choices tomorrow.",
+      "bigWord": "SLEEP"
+    },
+    {
+      "type": "text",
+      "title": "Create a Wind-Down.",
+      "text": "An hour before bed, dim the lights and ditch the screens. A calm mind invites restful sleep.",
+      "bigWord": "UNPLUG"
+    },
+    {
+      "type": "text",
+      "title": "Rest is Productive.",
+      "text": "Your muscles grow and repair on rest days. Honor them. A day off isn't quitting; it's strategic recovery.",
+      "bigWord": "RECOVER"
+    },
+    {
+      "type": "text",
+      "title": "Hydrate First.",
+      "text": "Before your morning coffee, drink a full glass of water. It kickstarts your metabolism and rehydrates you after sleep.",
+      "bigWord": "HYDRATE"
+    },
+    {
+      "type": "text",
+      "title": "Eat Whole Foods.",
+      "text": "Choose foods that are ingredients, not foods that *have* ingredients. Nature's packaging is best.",
+      "bigWord": "WHOLE"
+    },
+    {
+      "type": "text",
+      "title": "Fiber is Your Friend.",
+      "text": "Fiber from fruits, vegetables, and whole grains keeps you full and your gut happy. Aim for variety.",
+      "bigWord": "FIBER"
+    },
+    {
+      "type": "text",
+      "title": "Cook Once, Eat Twice.",
+      "text": "When you make a healthy meal, double the recipe. Your future self will thank you for the easy, ready-to-go option.",
+      "bigWord": "LEFTOVERS"
+    },
+    {
+      "type": "text",
+      "title": "Mindful Plate.",
+      "text": "Sit at a table, without screens, and focus on your meal. You'll enjoy it more and recognize fullness cues better.",
+      "bigWord": "FOCUS"
+    },
+    {
+      "type": "text",
+      "title": "Find Joy in Movement.",
+      "text": "Don't force a workout you hate. Dance, hike, swim, or play. If it feels like fun, you'll keep doing it.",
+      "bigWord": "JOY"
+    },
+    {
+      "type": "text",
+      "title": "Stand Up Every Hour.",
+      "text": "Set a simple timer to stand, stretch, or walk for a minute. Breaking up sitting time is a powerful health hack.",
+      "bigWord": "STAND"
+    },
+    {
+      "type": "text",
+      "title": "Strength Matters.",
+      "text": "Add some form of resistance training. Building muscle boosts your metabolism 24/7.",
+      "bigWord": "LIFT"
+    },
+    {
+      "type": "text",
+      "title": "The 5-Minute Rule.",
+      "text": "Don't want to do it? Just commit to five minutes. Permission to stop after five minutes often turns into a full session.",
+      "bigWord": "FIVE"
+    },
+    {
+      "type": "text",
+      "title": "Schedule It In.",
+      "text": "Treat your walk or workout like a doctor's appointment. Block it on your calendar and protect that time.",
+      "bigWord": "APPOINTMENT"
+    },
+    {
+      "type": "text",
+      "title": "Sunday Reset.",
+      "text": "Spend 30 minutes on Sunday planning one healthy meal or scheduling your walks for the week. A little planning prevents chaos.",
+      "bigWord": "PLAN"
+    },
+    {
+      "type": "text",
+      "title": "Pack Your Gym Bag.",
+      "text": "Pack your workout gear the night before and put it by the door. Eliminate morning decision fatigue.",
+      "bigWord": "READY"
+    },
+    {
+      "type": "text",
+      "title": "Create Friction.",
+      "text": "Put junk food on a high shelf or in the basement. Making it inconvenient gives your better judgment a chance to win.",
+      "bigWord": "FRICTION"
+    },
+    {
+      "type": "text",
+      "title": "Carry a Bottle.",
+      "text": "Keep water within arm's reach all day. Visual cues and easy access make hydration automatic.",
+      "bigWord": "BOTTLE"
+    },
+    {
+      "type": "text",
+      "title": "Just Breathe.",
+      "text": "When stressed, take three slow, deep breaths. It instantly calms your nervous system and resets your focus.",
+      "bigWord": "BREATHE"
+    },
+    {
+      "type": "text",
+      "title": "Walk it Out.",
+      "text": "Feeling overwhelmed? A 10-minute walk outside can dissolve stress and spark new ideas. Nature is a reset button.",
+      "bigWord": "ESCAPE"
+    },
+    {
+      "type": "text",
+      "title": "You Are Not Your Thoughts.",
+      "text": "A craving is just a passing thought, not a command. Observe it without judgment and let it go.",
+      "bigWord": "OBSERVE"
+    },
+    {
+      "type": "text",
+      "title": "Honor Your Rhythm.",
+      "text": "Go to bed and wake up around the same time, even on weekends. Consistency anchors your body's internal clock.",
+      "bigWord": "RHYTHM"
+    }
+  ]
+}
